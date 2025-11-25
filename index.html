@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Персональна сторінка фахівця</title>
+  <style>
+body {
+    font-family: Arial, sans-serif;
+    background: url('wallpaper.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 700px;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 10px;
+}
+.header, .footer {
+    background: rgb(131, 131, 131);
+    height: 130px;
+    padding: 1px;
+}
+.header .logo { float:left; font-weight:bold; }
+.header .menu{
+    background: gray;
+    height: 100px;
+    padding: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;          
+  }
+.clear { clear: both; }
+.content {
+    min-height: 300px;
+    padding: 10px;
+}
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 5px 0; }
+img.profile {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.card { border: 1px solid #ddd; padding: 8px; margin: 8px 0; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+     <div class="logo"><img src="cat on watermelon.jpg" alt="Логотип" width="125" height="125"></div>
+      <div class="menu">
+        <nav>
+          <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="rezume.html">Резюме</a></li>
+            <li><a href="portfolio.html" target="_blank">Портфоліо</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+            <li><a href="form-contact.html" target="_blank">Форма зворотного зв'язку</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="clear"></div>
+    </div>
+
+    <div class="content">
+      <img src="10100.jpg" alt="Фото фахівця" class="profile" title="Фото фахівця"size 250x250 align="center">
+      <h1 style="text-align: center;">Спеціаліст з веб-розробки</h1>
+      <p style="text-align: center;">Привіт! Я — студент/спеціаліст, який створює веб-сайти за допомогою HTML, CSS та базового JavaScript. Тут ви знайдете моє резюме, портфоліо робіт та контакти.</p>
+    </div>
+
+    <div class="footer">
+      <div>Соціальні мережі</div>
+      <p>
+        <a href="https://www.instagram.com/olobersykes?igsh=aHBtbGJ6MHF0bXpz" target="_blank">Instagram</a><br>
+      <div>Адреса</div>
+      <p>М.Вінниця, вул. Івана Дзюби 4</p>
+    </div>
+  </div>
+</body>
+</html>
